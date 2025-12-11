@@ -1,0 +1,1 @@
+# cpp02 initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin git@github.com:prizzaflutter/cpp02.gitgit push -u origin main
